@@ -37,18 +37,18 @@
         "ai-agents"
       ],
       "title": "Production automation at a property services group",
-      "pitch": "Five systems live in my first month, each with failure alerting and a written runbook.",
+      "pitch": "First system live on day 4 and five in daily use by week 13, each with failure alerting and a written runbook.",
       "number": {
         "value": "5",
-        "label": "production systems live in my first 30 days",
+        "label": "systems in daily use by week 13",
         "source": "Employer work. Walkthrough available in an interview."
       },
       "problem": "Requests, deals and scanned paperwork were handled by hand, with retyping at every step.",
-      "built": "Three systems built and two taken over in month one, then more since.",
+      "built": "Three systems built and two taken over and hardened, then more since.",
       "before": "Free text requests with no reference number. Paperwork filed by hand.",
       "after": "Requests become numbered tickets. All five systems alert when they fail, and each has a written runbook.",
       "outcomes": [
-        "Five systems live in month one: three built, two inherited and hardened.",
+        "Five systems in daily use by week 13: three built, two inherited and hardened.",
         "200 of 200 historic deals migrated with zero errors.",
         "A lease application engine of about 20 flows, tested on 17 cases and 300 combinations. Go-live pending.",
         "A Xero supplier bill integration, live in one organisation.",
